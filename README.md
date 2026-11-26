@@ -19,7 +19,7 @@ Without the controller, the grid on screen plays with mouse or touch, and the co
 ## The grid is the pan
 
 ```
-s  ⇧  8  9  9  7  s  s        ⇧  shift
+⇧  s  8  9  9  7  s  s        ⇧  shift
 s  8  8● 9● 9● 7● 7  s        D  ding
 6  8  8● 9  9  7● 7  5        s  shell
 6  6● 6  D  D  5  5● 5        ●  centre of a field
